@@ -5,9 +5,9 @@ pada anak menggunakan metode forward chaining, dilengkapi fitur login,
 data anak, dan diagnosis.
 
 ## Anggota Tim
-- Gaza Abrarrasyid — feature/login (Login Orang Tua) dan feature/main (Program Utama)
-- Syabrina Nurhalizah — feature/diagnosis (Data Anak dan Diagnosis)
-- Novianti Nurfitri Yara — feature/kelola-pakar (Gejala, Gangguan, dan Aturan)
+- Gaza Abrarrasyid 1841 — feature/login (Login Orang Tua) dan feature/main (Program Utama)
+- Syabrina Nurhalizah (1794)— feature/diagnosis (Data Anak dan Diagnosis)
+- Novianti Nurfitri Yara (1809) — feature/kelola-pakar (Gejala, Gangguan, dan Aturan)
 
 ## Cara Menjalankan
 1. Clone repository: `git clone https://github.com/gazaargh/sistem-pakar-gangguan-tidur-anak.git`
